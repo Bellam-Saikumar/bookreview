@@ -8,7 +8,7 @@ import FeatureBooks from "../../components/FeatureBooks/FeatureBooks";
 function Home() {
   const [category, setCategory] = useState("All");
   const url = "https://bookreview-backend-q0jw.onrender.com"; 
-
+//Home page
   return (
     <div className="home">
       <Header />
